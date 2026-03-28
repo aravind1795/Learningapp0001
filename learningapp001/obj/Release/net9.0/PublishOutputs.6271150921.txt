@@ -1,0 +1,7 @@
+I:\Learing_Azure\Az Powershell\learningapp0001\learningapp001\bin\Publish\learningapp001.exe
+I:\Learing_Azure\Az Powershell\learningapp0001\learningapp001\bin\Publish\appsettings.Development.json
+I:\Learing_Azure\Az Powershell\learningapp0001\learningapp001\bin\Publish\appsettings.json
+I:\Learing_Azure\Az Powershell\learningapp0001\learningapp001\bin\Publish\learningapp001.dll
+I:\Learing_Azure\Az Powershell\learningapp0001\learningapp001\bin\Publish\learningapp001.deps.json
+I:\Learing_Azure\Az Powershell\learningapp0001\learningapp001\bin\Publish\learningapp001.runtimeconfig.json
+I:\Learing_Azure\Az Powershell\learningapp0001\learningapp001\bin\Publish\learningapp001.pdb
